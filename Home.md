@@ -1,1 +1,1 @@
-Welcome to the HolidayPlanning wiki!
+Секретный код ищите в первой теме
