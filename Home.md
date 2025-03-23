@@ -7,6 +7,7 @@
 https://console.firebase.google.com/u/0/project/holidayplanning-da398/firestore/databases/-default-
 
 Как и куда добавлять ключ google?
+
 Скачать ключ .json в папку HolidayPlanningApi.
 Прописать в Program.cs в string path на рисунке в @""
 ![изображение](https://github.com/user-attachments/assets/b960a692-9943-407d-ab03-8eca9a6cd9f6)
