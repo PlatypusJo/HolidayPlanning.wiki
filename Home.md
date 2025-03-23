@@ -10,5 +10,5 @@ https://console.firebase.google.com/u/0/project/holidayplanning-da398/firestore/
 
 Скачать ключ .json в папку HolidayPlanningApi.
 Прописать в Program.cs в string path на рисунке в @""
-![изображение](https://github.com/user-attachments/assets/8c5c5033-ac4d-4e01-8222-617f1b490651)
+![изображение](https://github.com/user-attachments/assets/cab0d7f7-ce8b-4014-a212-f54b7b79ff01)
 
