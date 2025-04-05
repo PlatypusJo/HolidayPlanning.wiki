@@ -12,3 +12,5 @@ https://console.firebase.google.com/u/0/project/holidayplanning-da398/firestore/
 Прописать в Program.cs в string path на рисунке в @""
 ![изображение](https://github.com/user-attachments/assets/cab0d7f7-ce8b-4014-a212-f54b7b79ff01)
 
+Клиент: https://github.com/Sharik2468/HolidayPlanningClient
+
